@@ -23,7 +23,7 @@
 
 ## 作り直し方
 
-Python 3.12 で確かめた。`pip install -r requirements.txt` のあと、このフォルダで：
+Python 3.13 で確かめた。`pip install -r requirements.txt` のあと、このフォルダで：
 
 | コマンド | すること | 時間のめやす（2 コア） |
 |---|---|---|
