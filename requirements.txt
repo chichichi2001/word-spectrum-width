@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+# only for scripts/from_source.py
+jieba==0.42.1
+fugashi==1.5.2
+unidic-lite==1.0.8
