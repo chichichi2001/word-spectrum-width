@@ -29,9 +29,10 @@ def get(url, timeout=180):
 # ------------------------------------------------------------------ cutting into words
 def words_common(text, turkish=False):
     """NFC and casefold; a word is a run of letters, marks and numbers; an apostrophe between two of them stays in the
-    word; words made only of numbers are dropped."""
-    is_word = lambda c: unicodedata.category(c)[0] in "LMN"
-    t = unicodedata.normalize("NFC", text)
+    word; words made only of numbers are dropped. The invisible joiners U+200C and U+200D are removed, and U+A789, a
+    letter in some alphabets although Unicode calls it a symbol, counts as a letter (both since 2026-12-27)."""
+    is_word = lambda c: unicodedata.category(c)[0] in "LMN" or c == "\ua789"
+    t = unicodedata.normalize("NFC", text.replace("\u200c", "").replace("\u200d", ""))
     if turkish:
         t = t.replace("İ", "i").replace("I", "ı")
     t = unicodedata.normalize("NFC", t.casefold())

@@ -45,7 +45,7 @@ ax.axhspan(D["original"].min(), D["original"].max(), color=BAND, zorder=0, lw=0)
 for z, (k, c, m, size, label) in enumerate((("1-gram", ONE, "D", 11, "文字 1-gram"), ("2-gram", TWO, "s", 11, "文字 2-gram"),
                                             ("3-gram", THREE, "^", 16, "文字 3-gram"), ("original", ORIGINAL, "o", 16, "原文"))):
     ax.scatter(length, D[k], s=size, marker=m, color=c, edgecolor="white", linewidth=0.4, label=label, zorder=3 + z)
-for id_, k, label, dx, dy in (("san-sanvel", "original", "サンスクリット", 0.15, 1.12), ("zh", "3-gram", "中国語", 0.12, 0.92),
+for id_, k, label, dx, dy in (("san-sandev", "original", "サンスクリット", 0.15, 1.12), ("zh", "3-gram", "中国語", 0.12, 0.92),
                               ("ja", "3-gram", "日本語", 0.12, 1.0)):
     i = next(j for j, b in enumerate(B) if b["id"] == id_)
     ax.annotate(label, (length[i], D[k][i]), xytext=(length[i] + dx, D[k][i] * dy), fontsize=6.5, color=INK,

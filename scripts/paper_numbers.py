@@ -126,7 +126,7 @@ check("限界", "δ がデータの富の幅を超えた言語", 10, len(out), d
 check("限界", "データの富の幅（桁）", (2.7, 3.7), min(r["observed_decades"] for r in near), max(r["observed_decades"] for r in near), digits=1)
 check("限界", "10 言語の δ の動き", (0.3, 0.7), min(map(w, out)), max(map(w, out)), digits=1)
 check("限界", "ほかの 29 言語の中央値", 0.25, np.median(list(map(w, inn))))
-s = next(r for r in near if r["id"] == "san-sanvel")
+s = next(r for r in near if r["id"] == "san-sandev")
 check("限界", "サンスクリットの動く範囲", (4.0, 4.7), s["delta_min"], s["delta_max"], digits=1)
 n5 = {}
 for r in T.load("misread_letters")["rows"]:
