@@ -1,0 +1,117 @@
+{
+ "made": "2026-12-27",
+ "rows": [
+  {
+   "id": "san-sandev",
+   "kind": "original",
+   "a": 3.7,
+   "delta": 5.089601082217757,
+   "decided": true
+  },
+  {
+   "id": "san-sandev",
+   "kind": "1-gram",
+   "a": 96.35,
+   "delta": 40.36917844517478,
+   "decided": true
+  },
+  {
+   "id": "san-sandev",
+   "kind": "2-gram",
+   "a": 57.8,
+   "delta": 23.81049360557168,
+   "decided": true
+  },
+  {
+   "id": "san-sandev",
+   "kind": "3-gram",
+   "a": 39.1,
+   "delta": 15.555936603653914,
+   "decided": true
+  },
+  {
+   "id": "suz-suzBl",
+   "kind": "original",
+   "a": 4.75,
+   "delta": 2.3804513957150677,
+   "decided": true
+  },
+  {
+   "id": "suz-suzBl",
+   "kind": "1-gram",
+   "a": 69.15,
+   "delta": 28.32142797938474,
+   "decided": true
+  },
+  {
+   "id": "suz-suzBl",
+   "kind": "2-gram",
+   "a": 5.65,
+   "delta": 11.64921527453173,
+   "decided": true
+  },
+  {
+   "id": "suz-suzBl",
+   "kind": "3-gram",
+   "a": 4.9,
+   "delta": 5.729986605899914,
+   "decided": true
+  },
+  {
+   "id": "juy-juy",
+   "kind": "original",
+   "a": 5.3,
+   "delta": 2.3845158977725665,
+   "decided": true
+  },
+  {
+   "id": "juy-juy",
+   "kind": "1-gram",
+   "a": 84.25,
+   "delta": 35.0403770125073,
+   "decided": true
+  },
+  {
+   "id": "juy-juy",
+   "kind": "2-gram",
+   "a": 45.15,
+   "delta": 17.699640433303813,
+   "decided": true
+  },
+  {
+   "id": "juy-juy",
+   "kind": "3-gram",
+   "a": 5.55,
+   "delta": 10.154619853539927,
+   "decided": true
+  },
+  {
+   "id": "ssx-ssx",
+   "kind": "original",
+   "a": 10.75,
+   "delta": 2.979810455826276,
+   "decided": true
+  },
+  {
+   "id": "ssx-ssx",
+   "kind": "1-gram",
+   "a": 63.15,
+   "delta": 25.466710769449616,
+   "decided": true
+  },
+  {
+   "id": "ssx-ssx",
+   "kind": "2-gram",
+   "a": 33.65,
+   "delta": 12.21186906630191,
+   "decided": true
+  },
+  {
+   "id": "ssx-ssx",
+   "kind": "3-gram",
+   "a": 4.55,
+   "delta": 8.071761641913755,
+   "decided": true
+  }
+ ]
+}
