@@ -19,11 +19,28 @@ Python 3.13 で動作を確認しています。`pip install -r requirements.txt
 ```python
 from collections import Counter
 from spectrum_width.fit import measure
-words = open("text.txt", encoding="utf-8").read().split()[:30_000]
+from spectrum_width.texts import words_common
+text = open("text.txt", encoding="utf-8").read()
+words = words_common(text)[:30_000]
 print(measure(Counter(words).values())["delta"])
 ```
 
-δ は文章の長さによって変わります。論文の範囲（1.9〜4.4）と比べるときは 3 万語にそろえてください。この例は空白で語を区切るので、日本語や中国語の文章は先に語に分けておく必要があります。
+δ は文章の長さと語の区切り方によって変わります。論文の範囲（1.9〜4.4）と比べるときは、3 万語にそろえて論文と同じ区切り方を使ってください。
+
+### 語の区切り方
+
+論文では言語ごとに次の方法で語を区切りました。どの関数も `spectrum_width/texts.py` にあります。
+
+| 言語 | 区切り方 | 関数 |
+|---|---|---|
+| 日本語 | fugashi と unidic-lite で形態素解析をする | `words_japanese(text)` |
+| 中国語 | jieba で単語分割をする | `words_chinese(text, dictionary)`（`dictionary` は jieba の `dict.txt.big` の場所） |
+| トルコ語 | 空白と記号で区切る（小文字にそろえるとき i と ı を区別する） | `words_common(text, turkish=True)` |
+| ほかの 36 言語 | 空白と記号で区切る | `words_common(text)` |
+
+空白と記号で区切る言語では、大文字を小文字にそろえ、つなげて書かれたものをそのまま 1 語と数えます。たとえばアラビア語の接続詞や前置詞には次の語につなげて書くものがあり、サンスクリット語には連声で語どうしがつながる所があります。どちらも分けていません。逆にベトナム語は空白が音節ごとに入るので、音節を 1 語と数えています。
+
+タイ語のように空白で語を区切らない言語は、この論文では扱っていません。測るときは、その言語用の単語分割の道具で先に語に分けてください。
 
 ## フォルダの中身
 
