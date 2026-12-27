@@ -1,6 +1,6 @@
 # 新約聖書 39 言語とランダムテキストの頻度スペクトル
 
-言語処理学会第 33 回年次大会（NLP2027）に投稿した同じ題の論文（本田千紗）のコードとデータです。論文へのリンクは予稿集が公開されたら足します。
+言語処理学会第 33 回年次大会（NLP2027）に投稿した同じ題の論文（本田千紗）のコードとデータです。論文の日本語版と英語版は[プレプリント](https://doi.org/10.5281/zenodo.25673679)で読めます。予稿集へのリンクは公開されたら足します。
 
 文章の中には 1 回しか出てこない語もあれば、何百回も出てくる語もあります。「1 回だけ出た語が何種類、2 回出た語が何種類」と並べた表を頻度スペクトルと呼びます。この論文では 39 言語の新約聖書の頻度スペクトルを、それぞれの文字の並びだけをまねて作ったランダムテキストの頻度スペクトルと比べました。
 
@@ -12,7 +12,7 @@
 
 青い丸が実際の新約聖書の文章（以下、原文）、ほかの記号がランダムテキスト（文字 n-gram の生成文）です。灰色の帯は原文 39 言語の δ の範囲（1.9〜5.1）です。
 
-*Code and data for a Japanese conference paper on the word-frequency spectra of the New Testament in 39 languages and of random texts generated from them. The data are counts only; no words are included. Comments in the code are in English.*
+*Code and data for a Japanese conference paper on the word-frequency spectra of the New Testament in 39 languages and of random texts generated from them. The data are counts only; no words are included. Comments in the code are in English. The paper is available in English and Japanese as a [preprint](https://doi.org/10.5281/zenodo.25673679).*
 
 ## 自分の文章で δ を測る
 
